@@ -8,7 +8,7 @@ lifespan 150
 start:
     if health <= 25 goto recover
     if enemy_dist == 1 goto defend
-    if can_reproduce == 1 and health >= 100 goto reproduce_check
+    if can_reproduce == 1 and health >= 100 and age >= 10 goto reproduce_check
     if enemies_near > 0 and roars_near == 0 goto signal
     if enemy_dist > 1 goto pursue
     if consumable_dist == 1 goto eat
