@@ -8,7 +8,7 @@ lifespan 150
 start:
     if health <= 30 goto recover
     if enemy_dist == 1 goto strike
-    if can_reproduce == 1 and health >= 100 goto reproduce_check
+    if can_reproduce == 1 and health >= 100 and age >= 10 goto reproduce_check
     if enemy_dist > 1 goto stalk
     if consumable_dist == 1 goto consume_resource
     if consumable_dist > 1 goto approach_resource
